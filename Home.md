@@ -3,7 +3,7 @@
 ## COM5012 – Object Oriented Programming CW1
 
 ### Student Name
-Rohit Chaudhary
+Rohit Kumar Chaudhary
 
 ### Overview
 This project implements a partial Smart Library Management System (SLMS) using C++.
