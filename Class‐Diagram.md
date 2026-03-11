@@ -1,1 +1,1 @@
-<img width="1024" height="1536" alt="UML-Diagram" src="https://github.com/user-attachments/assets/8d1387f5-f149-4023-8caf-187a3f64c069" />
+<img width="1024" height="1536" alt="SLMS- CLASS DIAGRAM" src="https://github.com/user-attachments/assets/e4d1448c-cfd6-4a05-99d7-7898ad4fd312" />
